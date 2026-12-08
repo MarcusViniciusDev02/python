@@ -1,2 +1,2 @@
-# dotnet
-Aprendizado .NET
+# Python
+Aprendizado Python.
